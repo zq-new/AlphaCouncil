@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { AgentRole, AnalysisStatus, WorkflowState, AgentConfig, ApiKeys } from './types';
 import { runAnalystsStage, runManagersStage, runRiskStage, runGMStage } from './services/geminiService';
 import { fetchStockData, formatStockDataForPrompt } from './services/juheService';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 import StockInput from './components/StockInput';
 import AgentCard from './components/AgentCard';
@@ -333,6 +334,7 @@ const App: React.FC = () => {
              </section>
         </div>
       </main>
+      <SpeedInsights />
     </div>
   );
 };
